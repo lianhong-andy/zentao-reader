@@ -21,9 +21,27 @@ This skill reads a ZenTao plan and all its contained stories by simulating the l
 
 ## Example Usage
 
+### Example 1: Basic Usage
+
 ```
 User: "I need to read all stories in this ZenTao plan: https://tsintergy.chandao.com/productplan-view-3592.html. My username is 'user123' and password is 'pass456'."
 Assistant: "I'll help you read the ZenTao plan and its stories. Let me use the ZenTao Plan Reader skill to access them."
+```
+
+### Example 2: Providing Credentials Separately
+
+```
+User: "Please help me read all stories in this ZenTao plan: https://tsintergy.chandao.com/productplan-view-3592.html"
+Assistant: "To access the ZenTao plan, I need your ZenTao username and password."
+User: "My username is 'testuser' and password is 'mypassword'"
+Assistant: "Thank you. I'll use the ZenTao Plan Reader skill to retrieve all stories from the plan."
+```
+
+### Example 3: Requesting Specific Information from Plan
+
+```
+User: "Can you get all stories from this ZenTao plan and summarize them for me? The plan link is https://tsintergy.chandao.com/productplan-view-3592.html. My credentials are username: 'user123', password: 'pass456'"
+Assistant: "I'll help you get all stories from the ZenTao plan and provide a summary. Let me use the ZenTao Plan Reader skill."
 ```
 
 ## Implementation Steps
