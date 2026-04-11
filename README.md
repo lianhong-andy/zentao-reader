@@ -19,6 +19,7 @@ ZenTao Reader 是一个用于读取禅道链接内容的技能，通过模拟登
 ![Usage Instructions](./img.png)
 ![Usage Instructions](./img_1.png)
 ![Usage Instructions](./img_2.png)
+![Usage Instructions](./img_3.png)
 
 ### 2.2 配置
 
