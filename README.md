@@ -17,6 +17,7 @@ ZenTao Reader 是一个用于读取禅道链接内容的技能，通过模拟登
 2. 将 ZenTao Reader 技能添加到您的项目中
 3. 技能文件位置：`.trae/skills/zentao_reader/`
 ![Usage Instructions](./img.png)
+![Usage Instructions](./img_1.png)
 
 ### 2.2 配置
 
